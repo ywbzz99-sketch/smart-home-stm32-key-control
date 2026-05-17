@@ -1,0 +1,23 @@
+# Keil MDK
+*.uvguix.*
+*.uvoptx
+Objects/
+Listings/
+DebugConfig/
+obj/
+*.bak
+*.dep
+*.iex
+JLinkLog.txt
+*.uvgui.*
+
+# Editor
+*.swp
+*.swo
+*~
+.vs/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
